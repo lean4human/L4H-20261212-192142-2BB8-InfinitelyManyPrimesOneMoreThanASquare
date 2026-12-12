@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-192142-2BB8-InfinitelyManyPrimesOneMoreThanASquare",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does the function $u^2+1$ take infinitely many distinct prime values as $u$ ranges over the integers?",
+          "title": "Landau’s problem on primes one more than a square",
+          "value": "The Lean proposition fixes infinitude for this specific quadratic. Taking absolute values preserves all prime values of the original expression. A proof establishes infinitely many distinct prime values, and a disproof establishes that the set of prime values is finite."
+        },
+        "zh": {
+          "statement": "当 $u$ 取遍整数时，函数 $u^2+1$ 是否取到无穷多个不同的素数值？",
+          "title": "Landau 的平方加一素数问题",
+          "value": "Lean 命题固定了这个二次式取素数值的无穷性。取绝对值保留原式的全部素数值。证明该命题即证实素数值有无穷多个，否证该命题即证实素数值集合有限。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Edmund Landau"
+        ],
+        "locator": "1912 Cambridge ICM lecture, published in the proceedings, volume I, in 1913. Printed page 106, question (1).",
+        "path": "README.md",
+        "prior_credit": "Edmund Landau states the question in the Cambridge lecture. The Formal Conjectures Authors record its equivalent infinitude statement in Lean. Jori Merikoski proves lower bounds for the largest prime factor infinitely often.",
+        "revision": "06d43e3343012320de7e5ae027a35ba72208a8b4",
+        "sha256": "be8cdd792b95fad24fef8b30e5030234256db7ed853ddc68c74d0e7b4c57e70d"
+      },
+      "state": "preparing",
+      "target_digest": "0ebc95128cd428b6d3239d3482c5c82c779205ac0b12081d43981eddc87af662"
+    }
+  }
 }
