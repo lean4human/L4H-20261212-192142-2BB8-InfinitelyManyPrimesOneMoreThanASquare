@@ -1,3 +1,19 @@
+# Landau’s problem on primes one more than a square
+
+## Original statement
+
+Does the function $u^2+1$ take infinitely many distinct prime values as $u$ ranges over the integers?
+
+## Source or original work
+
+Edmund Landau. “Gelöste und ungelöste Probleme aus der Theorie der Primzahlverteilung und der Riemannschen Zetafunktion.” In Proceedings of the Fifth International Congress of Mathematicians (Cambridge, 22–28 August 1912), edited by E. W. Hobson and A. E. H. Love, vol. I. Cambridge University Press, 1913, pp. 93–108. Question (1), p. 106.
+
+## Definitions and assumptions
+
+The input $u$ may be any integer, including zero and negative integers. The Lean proposition uses the equivalent nonnegative input $n=|u|$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
