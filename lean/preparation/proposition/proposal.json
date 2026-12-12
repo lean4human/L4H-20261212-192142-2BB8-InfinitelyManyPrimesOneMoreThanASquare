@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "变量 $u$ 可取任意整数，包括零和负整数。Lean 命题采用与原问等价的非负整数输入 $n=|u|$。",
+      "id": "integer-domain",
+      "lean_fragment": "n : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$u^2+1$",
+      "id": "quadratic",
+      "lean_fragment": "n ^ 2 + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "素数值",
+      "id": "prime-values",
+      "lean_fragment": "Nat.Prime (n ^ 2 + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinitely many distinct prime values",
+      "id": "distinct-infinitude",
+      "lean_fragment": "({n : ℕ | Nat.Prime (n ^ 2 + 1)} : Set ℕ).Infinite",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-80144f8c5baa2a30c7dbb816027ba9ccf3b50f33",
+  "reading": {
+    "en": {
+      "contribution": "The registered Lean proposition expresses the question through the set of nonnegative inputs that give prime outputs. The quadratic increases strictly on these inputs. A proof would establish infinitely many distinct prime outputs, and a disproof would establish that the set of prime outputs is finite.",
+      "credit": "Edmund Landau posed question one in his Cambridge congress lecture of 1912, published in 1913. The Formal Conjectures Authors recorded the equivalent Lean statement. Jori Merikoski proved lower bounds for the largest prime factor at infinitely many inputs.",
+      "motivation": "Landau’s question asks whether a particularly simple quadratic produces infinitely many primes. Large prime divisors of its values offer a concrete way to measure partial progress.",
+      "statement": "Does the function $u^2+1$ take infinitely many distinct prime values as $u$ ranges over the integers?",
+      "title": "Landau’s problem on primes one more than a square"
+    },
+    "zh": {
+      "contribution": "登记的 Lean 命题考察使二次式取素数值的非负整数集合。二次式在这些输入上严格递增。证明将确立素数值有无穷多个，否证将确立素数值集合有限。",
+      "credit": "Edmund Landau 在一九一二年剑桥国际数学家大会讲演中提出第一问，讲稿于一九一三年出版。Formal Conjectures 项目的作者记录了等价的 Lean 陈述。Jori Merikoski 证明了在无穷多个输入上成立的最大素因子下界。",
+      "motivation": "Landau 的问题问一个简单的二次式能否取到无穷多个素数值。研究这些值的最大素因子有多大，是衡量部分进展的一种方法。",
+      "statement": "当 $u$ 取遍整数时，函数 $u^2+1$ 是否取到无穷多个不同的素数值？",
+      "title": "Landau 的平方加一素数问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-192142-2BB8-InfinitelyManyPrimesOneMoreThanASquare",
+  "review_scope": {
+    "boundary_cases": "Zero is allowed and yields one, which the prime predicate excludes. Both one and minus one yield the same prime two, represented once by the natural input one. Both two and minus two yield five. For odd magnitudes greater than one the output is even and exceeds two.",
+    "correspondence": {
+      "conclusion": "The source asks whether the set of prime outputs is infinite. Lean asserts that the set of natural inputs with prime output is infinite. For naturals a < b, the difference in their outputs is (b − a)(b + a) > 0, so each such natural input gives a distinct prime.",
+      "correspondence": "Writing S for the set of natural inputs passing the prime predicate, n ↦ n squared plus one maps S bijectively onto the original prime-value set. For surjectivity take the absolute value of an integer witness, and for injectivity use strict increase on the naturals. The two sets are infinite or finite together.",
+      "definitions": "The source expression is u squared plus one. Its values are positive integers and primality means ordinary positive prime number. The Lean expression n ^ 2 + 1 computes the same value on the absolute magnitude n, and Nat.Prime tests that entire natural number.",
+      "hypotheses": "Landau allows every integer u. Every integer has a natural absolute magnitude and every natural magnitude occurs, represented by that nonnegative integer. The propositional definition uses a set of natural numbers and has no additional premise.",
+      "reviewer": "site-review-MqhIQzEGP1cxKCM_r_LPacuqRlMuI0yJmcQRgAb6Ig0",
+      "scope": "This is question (1) in the 1912 lecture published in 1913. On the same page, (2) asks whether every even integer greater than two is a sum of two primes, (3) asks for infinitely many prime pairs with difference two, and (4) asks for a prime in each interval between consecutive positive integer squares.",
+      "source_statement": "In print and PDF page 106, question (1) asks whether the function u squared plus one represents infinitely many primes for integer u. The scan shows the base u and the numeral 1, which the OCR misreads. The frozen English and Chinese statements preserve that question."
+    },
+    "dependencies": "The frozen file imports Mathlib for natural-number operations, Nat.Prime and Set.Infinite. The pinned Formal Conjectures declaration independently records the same proposition. Elementary arithmetic and set cardinality establish the equivalence.",
+    "domains": "The original input set is the integers. Lean uses ℕ, including zero, for the absolute magnitudes. The output set consists of positive integers and embeds from ℕ into ℤ without changing equality or ordinary primality.",
+    "nonvacuity": "The natural inputs one and two yield distinct primes two and five. Magnitude three yields ten and fails the prime test. These cases exhibit both sides of the filter, and infinitude requires qualifying magnitudes above every fixed bound.",
+    "preparer": "site-publication-80144f8c5baa2a30c7dbb816027ba9ccf3b50f33",
+    "reviewer": "site-review-MqhIQzEGP1cxKCM_r_LPacuqRlMuI0yJmcQRgAb6Ig0",
+    "source_sha256": "931bf7fe4c5e4f3862510881f3833c7f92c6aa45e47344fb407021416606427e",
+    "target_digest": "0ebc95128cd428b6d3239d3482c5c82c779205ac0b12081d43981eddc87af662"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Edmund Landau"
+    ],
+    "locator": "1912 Cambridge ICM lecture, published in the proceedings, volume I, in 1913. Printed page 106, question (1).",
+    "path": "README.md",
+    "prior_credit": "Edmund Landau states the question in the Cambridge lecture. The Formal Conjectures Authors record its equivalent infinitude statement in Lean. Jori Merikoski proves lower bounds for the largest prime factor infinitely often.",
+    "revision": "80144f8c5baa2a30c7dbb816027ba9ccf3b50f33",
+    "sha256": "931bf7fe4c5e4f3862510881f3833c7f92c6aa45e47344fb407021416606427e"
+  },
+  "source_digest": "931bf7fe4c5e4f3862510881f3833c7f92c6aa45e47344fb407021416606427e",
+  "sources": {
+    "README.md": {
+      "sha256": "931bf7fe4c5e4f3862510881f3833c7f92c6aa45e47344fb407021416606427e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n({n : ℕ | Nat.Prime (n ^ 2 + 1)} : Set ℕ).Infinite\n)\n",
+    "state": "preparing",
+    "target_digest": "0ebc95128cd428b6d3239d3482c5c82c779205ac0b12081d43981eddc87af662"
+  },
+  "target_id": "proposition"
+}
