@@ -31,8 +31,8 @@
         "locator": "1912 Cambridge ICM lecture, published in the proceedings, volume I, in 1913. Printed page 106, question (1).",
         "path": "README.md",
         "prior_credit": "Edmund Landau states the question in the Cambridge lecture. The Formal Conjectures Authors record its equivalent infinitude statement in Lean. Jori Merikoski proves lower bounds for the largest prime factor infinitely often.",
-        "revision": "06d43e3343012320de7e5ae027a35ba72208a8b4",
-        "sha256": "be8cdd792b95fad24fef8b30e5030234256db7ed853ddc68c74d0e7b4c57e70d"
+        "revision": "80144f8c5baa2a30c7dbb816027ba9ccf3b50f33",
+        "sha256": "931bf7fe4c5e4f3862510881f3833c7f92c6aa45e47344fb407021416606427e"
       },
       "state": "preparing",
       "target_digest": "0ebc95128cd428b6d3239d3482c5c82c779205ac0b12081d43981eddc87af662"
